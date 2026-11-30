@@ -60,6 +60,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [Klarna | Shop now. Pay later.](https://play.google.com/store/apps/details?id=com.myklarnamobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/314)
 - [Kraken: Buy Crypto & Stocks](https://play.google.com/store/apps/details?id=com.kraken.invest.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1049)
 - [Moneco](https://play.google.com/store/apps/details?id=com.monecohq.mobile.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/780)
+- [moomoo: Investing & Trading](https://play.google.com/store/apps/details?id=com.moomoo.trade) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1158)
 - [Neverless: Stocks & Crypto](https://play.google.com/store/apps/details?id=money.boku.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1068)
   - You can't install this app via Google Play because of Play Integrity. However, you can work around this restriction by using the Aurora Store instead.
 - [Payoneer](https://play.google.com/store/apps/details?id=com.payoneer.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/445)
@@ -67,7 +68,9 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [Paysend Money Transfer App](https://play.google.com/store/apps/details?id=com.paysend.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/222)
 - [Plum: Smart Saving & Investing](https://play.google.com/store/apps/details?id=com.withplum.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/968)
 - [RedotPay: Crypto Card & Pay](https://play.google.com/store/apps/details?id=com.redotpay) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/779)
+- [Remitly: Money transfer app](https://play.google.com/store/apps/details?id=com.remitly.androidapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1149)
 - [Revolut - Mobile Finance](https://play.google.com/store/apps/details?id=com.revolut.revolut) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/90)
+- [Sendwave: Send Money Abroad](https://play.google.com/store/apps/details?id=com.mychime.waveremit.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1150)
 - [Swoo: digital wallet](https://play.google.com/store/apps/details?id=com.cardsmobile.swoo) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/795)
 - [UnionPay APP](https://play.google.com/store/apps/details?id=com.unionpay) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/421)
 - [Wero](https://play.google.com/store/apps/details?id=eu.epicompany.wero.wallet) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/663)
@@ -111,7 +114,8 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [CommBank](https://play.google.com/store/apps/details?id=com.commbank.netbank) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/75)
 - [Gateway Bank](https://play.google.com/store/apps/details?id=au.com.gateway.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/558)
 - [Great Southern Bank Australia](https://play.google.com/store/apps/details?id=au.com.cua.mb) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1056)
-- ~~[HSBC Australia](https://play.google.com/store/apps/details?id=au.com.hsbc.hsbcaustralia)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/375)
+- [HSBC Australia](https://play.google.com/store/apps/details?id=au.com.hsbc.hsbcaustralia) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/375)
+  - This app can be made to work via Activity Manager, see the comments.  
 - [ING Australia Banking](https://play.google.com/store/apps/details?id=au.com.ingdirect.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/500)
 - [Macquarie Mobile Banking](https://play.google.com/store/apps/details?id=au.com.macquarie.banking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/409)
 - [ME Bank](https://play.google.com/store/apps/details?id=au.com.mebank.banking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/203)
@@ -124,6 +128,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [People First Bank](https://play.google.com/store/apps/details?id=au.com.peoplefirstbank) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1130)
 - [Stake – Stocks | ETFs | SMSF](https://play.google.com/store/apps/details?id=com.stake.stake) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/801)
 - [St.George Mobile Banking](https://play.google.com/store/apps/details?id=org.stgeorge.bank) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/570)
+- [Teachers Mutual Bank](https://play.google.com/store/apps/details?id=com.appfactory.tmb) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1151)
 - [Ubank Money App](https://play.google.com/store/apps/details?id=au.com.bank86400) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/156)
 - [UniBank Australia](https://play.google.com/store/apps/details?id=au.com.cuscal.redi2pay.unib01) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/806)
 - [Up — Easy Money](https://play.google.com/store/apps/details?id=au.com.up.money) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/102)
@@ -201,7 +206,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 
 - [Banco da Amazônia](https://play.google.com/store/apps/details?id=la.foton.basa.mybankmobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/238)
 - [Banco do Brasil: abrir conta](https://play.google.com/store/apps/details?id=br.com.bb.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/235)
-- [Banco Itaú: Conta, Cartão e +](https://play.google.com/store/apps/details?id=com.itau) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/419)
+- ~~[Banco Itaú: Conta, Cartão e +](https://play.google.com/store/apps/details?id=com.itau)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/419)
 - ~~[Bradesco: Conta, Cartão e Pix!](https://play.google.com/store/apps/details?id=com.bradesco)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/236)
 - [Bradesco Net Empresa](https://play.google.com/store/apps/details?id=br.com.bradesco.netempresa) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/237)
 - [CAIXA](https://play.google.com/store/apps/details?id=br.com.gabba.Caixa) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/89)
@@ -242,6 +247,8 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [IBKR Mobile](https://play.google.com/store/apps/details?id=atws.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/241)
 - [KOHO: Canada's Money App](https://play.google.com/store/apps/details?id=ca.koho) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/889)
 - [MBNA Canada](https://play.google.com/store/apps/details?id=com.td.mbna) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/753)
+- [National Bank of Canada](https://play.google.com/store/apps/details?id=ca.bnc.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1165)
+- [NBC Wealth](https://play.google.com/store/apps/details?id=ca.bnc.wealth) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1166)
 - [Neo Financial](https://play.google.com/store/apps/details?id=com.neofinancial.neo) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/951)
 - [PC Financial Mobile](https://play.google.com/store/apps/details?id=ca.pcfinancial.bank) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/623)
 - [QuestMobile: Invest & Trade](https://play.google.com/store/apps/details?id=com.questrade.questmobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/115)
@@ -291,6 +298,9 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 
 ### Costa Rica
 
+- [BAC](https://play.google.com/store/apps/details?id=com.bac.bancamovil) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1170)
+- [Banca Móvil BAC](https://play.google.com/store/apps/details?id=net.bac.sbe.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1169)
+- ~~[KEKS Pay](https://play.google.com/store/apps/details?id=agency.sevenofnine.erstewallet.production)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1175)
 - [Scotiabank CR, Banca Móvil](https://play.google.com/store/apps/details?id=com.mobtion.scotiabank.mobilebanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/678)
 
 ### Croatia
@@ -299,7 +309,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [George Croatia](https://play.google.com/store/apps/details?id=hr.erstebank.george) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/373)
 - [KEKS Pay](https://play.google.com/store/apps/details?id=agency.sevenofnine.erstewallet.production) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/402)
 - [mHPB](https://play.google.com/store/apps/details?id=co.infinum.hpb) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/816)
-- ~~[mojaRBA BIZ](https://play.google.com/store/apps/details?id=hr.rba.mojarbabiz)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/819)
+- [mojaRBA BIZ](https://play.google.com/store/apps/details?id=hr.rba.mojarbabiz) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/819)
 - [m-zaba](https://play.google.com/store/apps/details?id=hr.asseco.android.zaba.new) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/461)
 - [m-zabaPS](https://play.google.com/store/apps/details?id=hr.asseco.android.mtoken.zabaPS) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/462)
 - [PBZ mobile banking application](https://play.google.com/store/apps/details?id=hr.asseco.android.intesa.isbd.pbz) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/403)
@@ -387,8 +397,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [AXA Banque France](https://play.google.com/store/apps/details?id=com.axabanque.fr) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/822)
 - [Banque Populaire](https://play.google.com/store/apps/details?id=fr.banquepopulaire.cyberplus) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/473)
 - [Banxo](https://play.google.com/store/apps/details?id=com.caisseepargne.android.mobilebanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/215)
-- ~~[BoursoBank](https://play.google.com/store/apps/details?id=com.boursorama.android.clients)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/147)
-  - This app appears to have stopped working for new logins.
+- [BoursoBank](https://play.google.com/store/apps/details?id=com.boursorama.android.clients) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/147)
 - [Chèque-Vacances](https://play.google.com/store/apps/details?id=fr.ancv.beneficiaire) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/866)
 - [CIC banque: Compte & Assurance](https://play.google.com/store/apps/details?id=com.cic_prod.bad) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/526)
 - [CIC Pay : paiement mobile](https://play.google.com/store/apps/details?id=com.ei.payment.app.cic) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/527)
@@ -404,7 +413,6 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [Mes Comptes CCF](https://play.google.com/store/apps/details?id=com.mmg.ccf) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/821)
 - [Mes Comptes BNP Paribas](https://play.google.com/store/apps/details?id=net.bnpparibas.mescomptes) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/165)
 - [Mes Comptes - LCL](https://play.google.com/store/apps/details?id=fr.lcl.android.customerarea) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/196)
-  - Secure app spawning must be disabled for this app to run!
 - [Monabanq - Banque en ligne](https://play.google.com/store/apps/details?id=com.mona_prod.bad) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1103)
 - [Mon Epargne](https://play.google.com/store/apps/details?id=com.amundi_ee.monEpargne) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/845)
 - [Nickel - An account for all](https://play.google.com/store/apps/details?id=com.fpe.comptenickel) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/631)
@@ -443,7 +451,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [ElsterSecure - sicherer Login](https://play.google.com/store/apps/details?id=de.elster.elstersecure.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/353)
 - [finanzen.net zero Aktien & ETF](https://play.google.com/store/apps/details?id=de.gratisbroker.android.mobileapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/321)
 - [finanzen.net zero Secure TAN](https://play.google.com/store/apps/details?id=de.gratisbroker.android.securetan) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/322)
-- [Finom • Geschäftskonto](https://play.google.com/store/apps/details?id=tech.pnlfin.finom) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1105
+- [Finom • Geschäftskonto](https://play.google.com/store/apps/details?id=tech.pnlfin.finom) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1105)
 - [flatex next: Aktien und ETF](https://play.google.com/store/apps/details?id=de.xcom.flatexde) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/59)
 - [FNZbanking](https://play.google.com/store/apps/details?id=com.ebase.banking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/381)
 - [GLS Banking](https://play.google.com/store/apps/details?id=de.gls.banking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/344)
@@ -498,8 +506,9 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - ~~[BOCHK中銀香港](https://play.google.com/store/apps/details?id=com.bochk.app.aos)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/482)
 - ~~[DBS IDEAL Mobile](https://play.google.com/store/apps/details?id=com.dbs.ideal)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/494)
 - ~~[EleBank](https://play.google.com/store/apps/details?id=com.airstarbank.mobilebanking)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/708)
-- [Hang Seng Personal Banking](https://play.google.com/store/apps/details?id=com.hangseng.rbmobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/529)
+- ~~[Hang Seng Personal Banking](https://play.google.com/store/apps/details?id=com.hangseng.rbmobile)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/529)
 - [HSBC HK Mobile Banking](https://play.google.com/store/apps/details?id=hk.com.hsbc.hsbchkmobilebanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/303)
+  - This app only runs in the owner profile.
 - [inMotion by CNCBI](https://play.google.com/store/apps/details?id=com.citic.inmotion) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/483)
 - [OCBC Hong Kong](https://play.google.com/store/apps/details?id=com.winghang) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/484)
 - [Octopus](https://play.google.com/store/apps/details?id=com.octopuscards.nfc_reader) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/485)
@@ -510,9 +519,10 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [GRÁNIT eBank](https://play.google.com/store/apps/details?id=hu.granitbank.granitbankapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/939)
 - [K&H mobilbank](https://play.google.com/store/apps/details?id=hu.khb) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/448)
 - [MagNet MobilBank](https://play.google.com/store/apps/details?id=hu.netbank.netbankdroid) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/677)
-- ~~[MBH Bank App](https://play.google.com/store/apps/details?id=hu.bb.mobilapp)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1075)
+- [MBH Bank App](https://play.google.com/store/apps/details?id=hu.bb.mobilapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1075)
 - [my Raiffeisen mobile app](https://play.google.com/store/apps/details?id=com.rbinternational.retail.mobileapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/668)
 - [OTP Bank HU](https://play.google.com/store/apps/details?id=hu.otpbank.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/245)
+- ~~[RaiPay Hungary](https://play.google.com/store/apps/details?id=hu.raiffeisen.mobilepay)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1178)
 - [Simple Classic #MakeItEasy](https://play.google.com/store/apps/details?id=com.otpmobil.simple) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/263)
 - [UniCredit mBanking](https://play.google.com/store/apps/details?id=hr.asseco.android.jimba.mUCI.hu) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/87)
 
@@ -695,7 +705,8 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [App Banamex](https://play.google.com/store/apps/details?id=com.citibanamex.banamexmobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/612)
 - [Banorte Movil](https://play.google.com/store/apps/details?id=org.microemu.android.model.common.VTUserApplicationBNRTMB) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/833)
 - [BBVA México](https://play.google.com/store/apps/details?id=com.bancomer.mbanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/607)
-- ~~[HSBC México](https://play.google.com/store/apps/details?id=mx.hsbc.hsbcmexico)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/832)
+- [HSBC México](https://play.google.com/store/apps/details?id=mx.hsbc.hsbcmexico) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/832)
+  - This app can likely be made to work via Activity Manager, see the comments.  
 - [Inbursa Móvil](https://play.google.com/store/apps/details?id=com.inbursa.client) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1108)
 - [Klar: Crédito, Cuenta y Ahorro](https://play.google.com/store/apps/details?id=mx.klar.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/498)
 - [Mercado Pago: cuenta digital](https://play.google.com/store/apps/details?id=com.mercadopago.wallet) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/503)
@@ -719,7 +730,8 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [bunq](https://play.google.com/store/apps/details?id=com.bunq.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/656)
 - [DEGIRO: Stock Trading App](https://play.google.com/store/apps/details?id=nl.degiro.trader) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/538)
 - [ING Bankieren](https://play.google.com/store/apps/details?id=com.ing.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/182)
-- [Knab Bankieren](https://play.google.com/store/apps/details?id=bvm.bvmapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/812)
+- ~~[Knab Bankieren](https://play.google.com/store/apps/details?id=bvm.bvmapp)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/812)
+  - Linking the Knab app to your bank account requires taking a selfie. The app relies on iProov for this, which is currently broken.
 - [Rabobank](https://play.google.com/store/apps/details?id=nl.rabomobiel) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/47)
 - [Regio Bank (De Volksbank)](https://play.google.com/store/apps/details?id=nl.devolksbank.regio.bankieren) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/450)
 - [SNS Bank (De Volksbank)](https://play.google.com/store/apps/details?id=nl.devolksbank.sns.bankieren) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/451)
@@ -790,6 +802,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [CIMB Bank Philippines](https://play.google.com/store/apps/details?id=com.cimbph.app2022) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/989)
 - [Coins: Buy Crypto & Pay Wallet](https://play.google.com/store/apps/details?id=asia.coins.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/994)
 - [EastWest EasyWay](https://play.google.com/store/apps/details?id=com.eastwest.mobile.dxp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/988)
+- [eGovPH](https://play.google.com/store/apps/details?id=egov.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1177)
 - [GCash](https://play.google.com/store/apps/details?id=com.globe.gcash.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/382)
 - [GoTyme Bank](https://play.google.com/store/apps/details?id=ph.com.gotyme) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/510)
 - [HSBC Philippines](https://play.google.com/store/apps/details?id=ph.hsbc.hsbcphilippines) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/991)
@@ -798,7 +811,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [Maya – savings, loans, cards​](https://play.google.com/store/apps/details?id=com.paymaya) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/985)
 - [Metrobank App](https://play.google.com/store/apps/details?id=ph.com.metrobank.mcc.mbonline) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/990)
   - The Google Play version of this app is incompatible on GrapheneOS due to Play Integrity. The version found on the Huawei AppGallery does not come with this problem though, everything should work if you install it through that instead.
-- ~~[RCBCpulz](https://play.google.com/store/apps/details?id=com.rcbc.pulz)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/602)
+- [RCBCpulz](https://play.google.com/store/apps/details?id=com.rcbc.pulz) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/602)
 - [Security Bank App](https://play.google.com/store/apps/details?id=com.securitybank.bbx) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/598)
 - [Tonik Bank: Loans & Deposits](https://play.google.com/store/apps/details?id=com.tonik.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1025)
 - [UnionBank Online](https://play.google.com/store/apps/details?id=com.unionbankph.online) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/984)
@@ -878,31 +891,43 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [George Srbija](https://play.google.com/store/apps/details?id=rs.erstebank.george) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/893)
 - [Moja mBanka](https://play.google.com/store/apps/details?id=rs.Raiffeisen.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/70)
 - ~~[RaiPay Raiffeisen bank Srbija](https://play.google.com/store/apps/details?id=rs.raiffeisen.raipay)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/702)
-- [Yettel Bank](https://play.google.com/store/apps/details?id=rs.yettelbank.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/885)
+- ~~[Yettel Bank](https://play.google.com/store/apps/details?id=rs.yettelbank.app)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/885)
+  - Logging into an existing account requires taking a selfie. The app relies on iProov for this, which is currently broken.
+
 
 ### Singapore
 
+- [AIA+ Singapore](https://play.google.com/store/apps/details?id=com.aia.sg.mypage.oneapp.wrapper.myaiasg) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1162)
 - [Amex Singapore](https://play.google.com/store/apps/details?id=com.americanexpress.android.acctsvcs.sg) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/590)
 - ~~[BigPay – financial services](https://play.google.com/store/apps/details?id=com.tpaay.bigpay)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/271)
 - [Chocolate Finance](https://play.google.com/store/apps/details?id=com.chocolatefinance.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/585)
 - [CIMB Clicks Singapore](https://play.google.com/store/apps/details?id=com.cimb.sg.clicksMobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/268)
 - [Citibank SG](https://play.google.com/store/apps/details?id=com.citibank.mobile.sg) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/267)
+- [CPF Mobile](https://play.google.com/store/apps/details?id=gov.sg.cpf.mycpf) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1157)
 - [DBS digibank](https://play.google.com/store/apps/details?id=com.dbs.sg.dbsmbanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1028)
 - [DBS digibank - wealth](https://play.google.com/store/apps/details?id=com.dbs.sg.iwealth) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/183)
-- [DBS IDEAL Mobile](https://play.google.com/store/apps/details?id=com.dbs.ideal) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/494)
+- ~~[DBS IDEAL Mobile](https://play.google.com/store/apps/details?id=com.dbs.ideal)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/494)
 - [DBS PayLah!](https://play.google.com/store/apps/details?id=com.dbs.dbspaylah) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/584)
 - [Grab - Taxi & Food Delivery](https://play.google.com/store/apps/details?id=com.grabtaxi.passenger) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/316)
 - [GXS Bank](https://play.google.com/store/apps/details?id=sg.com.gxs.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/315)
 - [iChange](https://play.google.com/store/apps/details?id=com.iapps.slide.userapp.ichange) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/320)
 - [Instarem: Send money overseas](https://play.google.com/store/apps/details?id=com.instarem.mobileapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/272)
+- [iOCBC Mobile Trading Platform](https://play.google.com/store/apps/details?id=com.iocbc.trademobile2) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1154)
+- [LifeSG](https://play.google.com/store/apps/details?id=sg.gov.app.mol) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1159)
+- [Longbridge: Trade & Invest](https://play.google.com/store/apps/details?id=global.longbridge.sg.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1164)
 - [MariBank](https://play.google.com/store/apps/details?id=sg.com.maribankmobile.digitalbank) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/586)
+- [NETS App](https://play.google.com/store/apps/details?id=com.mls.nets.reader) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1156)
 - [OCBC Business](https://play.google.com/store/apps/details?id=com.ocbc.mobilebv) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/587)
 - [OCBC Digital - Mobile Banking](https://play.google.com/store/apps/details?id=com.ocbc.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/146)
 - [SC Mobile Singapore](https://play.google.com/store/apps/details?id=air.app.scb.breeze.android.main.sg.prod) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/762)
 - [SFL Go](https://play.google.com/store/apps/details?id=sg.sfl.ib) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/273)
 - [SIF Mobile](https://play.google.com/store/apps/details?id=com.sif.retailbanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/270)
+- ~~[Singpass](https://play.google.com/store/apps/details?id=sg.ndi.sp)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1161)
+  - See the report for potential workarounds that may be applicable.
+- [SP: Utilities & EV Charging](https://play.google.com/store/apps/details?id=sg.com.singaporepower.spservices) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1160)
 - [Trust Bank SG](https://play.google.com/store/apps/details?id=sg.trust) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/589)
 - [UOB TMRW](https://play.google.com/store/apps/details?id=com.uob.mighty.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/890)
+- [Webull: Trade Stocks & Options](https://play.google.com/store/apps/details?id=org.dayup.stocks.sg) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1155)
 
 ### Slovakia
 
@@ -971,7 +996,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [ING Banca Móvil y Finanzas](https://play.google.com/store/apps/details?id=www.ingdirect.nativeframe) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1052)
 - [MyInvestor · Banco & Inversión](https://play.google.com/store/apps/details?id=com.myinvestor.es) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/898)
 - [Openbank – banca móvil](https://play.google.com/store/apps/details?id=es.openbank.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/240)
-- ~~[Unicaja | Banca Online](https://play.google.com/store/apps/details?id=es.unicajabanco.app)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/715)
+- [Unicaja | Banca Online](https://play.google.com/store/apps/details?id=es.unicajabanco.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/715)
 - [Ruralvía - Banca digital](https://play.google.com/store/apps/details?id=com.rsi.nba) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1120)
 - [Western Union Send Money](https://play.google.com/store/apps/details?id=com.westernunion.moneytransferr3app.es) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/881)
 
@@ -1022,6 +1047,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
   - Secure app spawning must be disabled for this app to run!
 - [Credit Suisse – CSX](https://play.google.com/store/apps/details?id=com.csg.cs.dnmb) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/72)
 - [debiX+](https://play.google.com/store/apps/details?id=com.sixgroup.debixplus) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/227)
+- [frankly. Pillar 3a](https://play.google.com/store/apps/details?id=ch.zkb.frankly) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1180)
 - ~~[GKB Mobile Banking](https://play.google.com/store/apps/details?id=com.gkb.mobilebanking.production.release)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1123)
 - ~~[MAP4 - NKB Mobile Banking](https://play.google.com/store/apps/details?id=com.nkb.map4.android.release)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1082)
 - [Migros Bank E-Banking](https://play.google.com/store/apps/details?id=ch.migrosbank.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/582)
@@ -1046,7 +1072,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [UBS TWINT](https://play.google.com/store/apps/details/UBS_TWINT?id=com.ubs.Paymit.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/507)
 - [UBS & UBS key4](https://play.google.com/store/apps/details?id=com.ubs.swidKXJ.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/493)
   - This app officially supports GrapheneOS.
-- [Valiant](https://play.google.com/store/apps/details?id=com.valiant.mobilebanking.release) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/998)
+- ~~[Valiant](https://play.google.com/store/apps/details?id=com.valiant.mobilebanking.release)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/998)
 - [Yuh - Your App. Your Money.](https://play.google.com/store/apps/details?id=com.yuh) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/509)
   - This app has whitelisted GrapheneOS through the hardware attestation api.
 - [ZKB Access](https://play.google.com/store/apps/details?id=ch.zkb.digipass) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/94)
@@ -1188,7 +1214,8 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [Card by FNBO](https://play.google.com/store/apps/details?id=com.firstbankcard.mobilebanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/887)
 - [Cash App](https://play.google.com/store/apps/details?id=com.squareup.cash) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/453)
 - [CEFCU Mobile Banking](https://play.google.com/store/apps/details?id=com.cefcu5095.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/641)
-- [Chase Mobile](https://play.google.com/store/apps/details?id=com.chase.sig.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/13)
+- ~~[Chase Mobile](https://play.google.com/store/apps/details?id=com.chase.sig.android)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/13)
+  - Chase blocks logins if it can't verify the user's age via Google Play. This appears to be broken.
 - [Chime – Mobile Banking](https://play.google.com/store/apps/details?id=com.onedebit.chime) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/46)
 - [Citadel Mobile Banking](https://play.google.com/store/apps/details?id=com.q2e.citadel5012android.citadelmobile.uwnmobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/773)
 - [CitiManager – Corporate Cards](https://play.google.com/store/apps/details?id=com.citi.mobile.ccc) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/511)
@@ -1202,6 +1229,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [Credit Union of the Rockies](https://play.google.com/store/apps/details?id=org.curockies.grip) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/961)
 - [Crew Finance](https://play.google.com/store/apps/details?id=com.trycrew.crew) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/807)
 - [DCU Digital Banking](https://play.google.com/store/apps/details?id=com.projectfinance.android.dcu) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/67)
+- [Desert Financial Mobile](https://play.google.com/store/apps/details?id=com.desertschools.mobilebanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1179)
 - [Discover Mobile](https://play.google.com/store/apps/details?id=com.discoverfinancial.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/64)
 - [E*TRADE: Invest. Trade. Save.](https://play.google.com/store/apps/details?id=com.etrade.mobilepro.activity) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/334)
 - [East West Bank Mobile](https://play.google.com/store/apps/details?id=com.ewbank.digital) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/392)
@@ -1220,6 +1248,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [GTE Mobile](https://play.google.com/store/apps/details?id=org.gtefinancial.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/81)
 - [GTE Cards](https://play.google.com/store/apps/details?id=com.a84102934.wallet.cardcontrol) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/82)
 - [Huntington Mobile Banking](https://play.google.com/store/apps/details?id=com.huntington.m) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/761)
+- [ICCU Mobile Banking](https://play.google.com/store/apps/details?id=com.iccu.iccu) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1167)
 - [KeyBank Mobile Banking](https://play.google.com/store/apps/details?id=com.key.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/958)
 - [Logix Banking](https://play.google.com/store/apps/details?id=com.logixbanking.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/676)
   - There are conflicting reports about this app.
@@ -1241,6 +1270,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - ~~[PSECU Mobile](https://play.google.com/store/apps/details?id=com.PSECUMobilePlus.com)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/610)
 - ~~[ATH Móvil](https://play.google.com/store/apps/details?id=com.evertec.athmovil.android)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1022)
 - [Robinhood: Trading & Investing](https://play.google.com/store/apps/details?id=com.robinhood.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/942)
+- [SBKC Mobile](https://play.google.com/store/apps/details?id=com.securitybankkc.grip) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1153)
 - [SchoolsFirst FCU Mobile](https://play.google.com/store/apps/details?id=org.schoolsfirstfcu.mobile.banking.isam) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/126)
 - [Schwab Mobile](https://play.google.com/store/apps/details?id=com.schwab.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/61)
 - [Service CU Mobile Banking](https://play.google.com/store/apps/details?id=com.ifs.mobilebanking.fiid9094) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/166)
