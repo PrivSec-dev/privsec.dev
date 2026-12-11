@@ -425,6 +425,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [MyCredo - Mobile Banking](https://play.google.com/store/apps/details?id=ge.qwerty.credo) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1077)
 - [TBC Bank](https://play.google.com/store/apps/details?id=com.icomvision.bsc.tbc) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1118)
   - You can't install this app via Google Play because of Play Integrity. However, you can work around this restriction by using the Aurora Store instead.
+
 ### Germany
 
 - [1822direkt Banking](https://play.google.com/store/apps/details?id=de.direkt1822.banking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/167)
@@ -442,7 +443,6 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [comdirect photoTAN App](https://play.google.com/store/apps/details?id=com.comdirect.phototan) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/349)
 - [Commerzbank Banking](https://play.google.com/store/apps/details?id=de.commerzbanking.mobil) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/22)
 - [Commerzbank photoTAN](https://play.google.com/store/apps/details?id=com.commerzbank.photoTAN) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/810)
-  - App2App functionality doesn't work.
 - [Consorsbank](https://play.google.com/store/apps/details?id=de.consorsbank) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/841)
 - [Consorsbank SecurePlus](https://play.google.com/store/apps/details?id=com.kobil.consors) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/168)
 - [Deutsche Bank Mobile](https://play.google.com/store/apps/details?id=com.db.pwcc.dbmobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/38)
@@ -538,7 +538,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 
 - [Axis Mobile: Pay, Invest & UPI](https://play.google.com/store/apps/details?id=com.axis.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/139)
 - [Bajaj Finserv: UPI,Loan,FD,MF](https://play.google.com/store/apps/details?id=org.altruist.BajajExperia) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/340)
-- ~~[BHIM Bharat's Own Payments App](https://play.google.com/store/apps/details?id=in.org.npci.upiapp)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/135)
+- [BHIM Bharat's Own Payments App](https://play.google.com/store/apps/details?id=in.org.npci.upiapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/135)
 - [BHIM PNB](https://play.google.com/store/apps/details?id=com.mgs.pnbupi) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/337)
 - [BHIM SBI Pay:Retail & Business](https://play.google.com/store/apps/details?id=com.sbi.upi) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/338)
 - ~~[bob World:Banking & Experience](https://play.google.com/store/apps/details?id=com.bankofbaroda.mconnect)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/724)
@@ -549,7 +549,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [IDFC FIRST Bank: MobileBanking](https://play.google.com/store/apps/details?id=com.idfcfirstbank.optimus) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/339)
 - [iMobile Pay: Banking, UPI](https://play.google.com/store/apps/details?id=com.csam.icici.bank.imobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/296)
 - [IndSMART IndianBank Mobile App](https://play.google.com/store/apps/details?id=com.iexceed.ib.digitalbankingprod) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/293)
-- [Kotak Bank: 811 Mobile App](https://play.google.com/store/apps/details?id=com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/905)
+- ~~[Kotak Bank: 811 Mobile App](https://play.google.com/store/apps/details?id=com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/905)
 - [Kotak Mobile Banking App](https://play.google.com/store/apps/details?id=com.msf.kbank.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/137)
 - [Paytm: Secure UPI Payments](https://play.google.com/store/apps/details?id=net.one97.paytm) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/140)
 - [PhonePe UPI, Payment, Recharge](https://play.google.com/store/apps/details?id=com.phonepe.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/134)
@@ -858,7 +858,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 
 - [CBQ Mobile](https://play.google.com/store/apps/details?id=com.cbq.CBMobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1071)
 - ~~[Dukhan Mobile](https://play.google.com/store/apps/details?id=com.Barwa)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1088)
-- ~~[QNB Mobile](https://play.google.com/store/apps/details?id=com.vipera.ts.starter.QNB)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1070)
+- [QNB Mobile](https://play.google.com/store/apps/details?id=com.vipera.ts.starter.QNB) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1070)
 
 ### Romania
 
