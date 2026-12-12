@@ -102,7 +102,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 ### Australia
 
 - [ANZ Australia](https://play.google.com/store/apps/details?id=com.anz.android.gomoney) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/157)
-- ~~[ANZ Plus](https://play.google.com/store/apps/details?id=com.anz.lotus)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/313)
+- [ANZ Plus](https://play.google.com/store/apps/details?id=com.anz.lotus) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/313)
 - [Bank Australia App](https://play.google.com/store/apps/details?id=com.fusion.banking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/55)
   - For this app to run you must block it from using the Play Integrity API.
 - [BankVic Mobile Banking](https://play.google.com/store/apps/details?id=com.bankvic.androidsmartapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/557)
@@ -507,7 +507,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 ### Hong Kong
 
 - ~~[BEA Mobile 東亞手機銀行](https://play.google.com/store/apps/details?id=com.mtel.androidbea)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1067)
-- ~~[BOCHK中銀香港](https://play.google.com/store/apps/details?id=com.bochk.app.aos)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/482)
+- [BOCHK中銀香港](https://play.google.com/store/apps/details?id=com.bochk.app.aos) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/482)
 - ~~[DBS IDEAL Mobile](https://play.google.com/store/apps/details?id=com.dbs.ideal)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/494)
 - ~~[EleBank](https://play.google.com/store/apps/details?id=com.airstarbank.mobilebanking)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/708)
 - ~~[Hang Seng Personal Banking](https://play.google.com/store/apps/details?id=com.hangseng.rbmobile)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/529)
@@ -635,7 +635,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [Rakuten Pay - 楽天ペイ - 楽天ポイントカードも利用できるスマホ決済アプリ](https://play.google.com/store/apps/details?id=jp.co.rakuten.pay) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/875)
 - [SBI新生銀行](https://play.google.com/store/apps/details?id=com.shinseibank.powerdirect) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/933)
 - [Sony Bank WALLET](https://play.google.com/store/apps/details?id=net.moneykit.sbw) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/937)
-- ~~[三菱ＵＦＪ銀行](https://play.google.com/store/apps/details?id=jp.mufg.bk.applisp.app)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/364)
+- [三菱ＵＦＪ銀行](https://play.google.com/store/apps/details?id=jp.mufg.bk.applisp.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/364)
 - [三井住友銀行アプリ](https://play.google.com/store/apps/details?id=jp.co.smbc.direct) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/370)
 - [京銀アプリ](https://play.google.com/store/apps/details?id=jp.co.kyoto.bankingappli) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/928)
 - [りそなグループアプリ](https://play.google.com/store/apps/details?id=jp.co.resona_gr.ss.SmartApp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/930)
@@ -1262,7 +1262,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - ~~[Openbank U.S.](https://play.google.com/store/apps/details?id=us.openbank.digital)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/751)
 - [Pentagon Federal Credit Union](https://play.google.com/store/apps/details?id=org.penfed.mobile.banking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/466)
 - [PNC Mobile](https://play.google.com/store/apps/details?id=com.pnc.ecommerce.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1017)
-- ~~[PSECU Mobile](https://play.google.com/store/apps/details?id=com.PSECUMobilePlus.com)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/610)
+- [PSECU Mobile](https://play.google.com/store/apps/details?id=com.PSECUMobilePlus.com) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/610)
 - ~~[ATH Móvil](https://play.google.com/store/apps/details?id=com.evertec.athmovil.android)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1022)
 - [Robinhood: Trading & Investing](https://play.google.com/store/apps/details?id=com.robinhood.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/942)
 - [SBKC Mobile](https://play.google.com/store/apps/details?id=com.securitybankkc.grip) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1153)
