@@ -300,14 +300,13 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 
 - [BAC](https://play.google.com/store/apps/details?id=com.bac.bancamovil) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1170)
 - [Banca Móvil BAC](https://play.google.com/store/apps/details?id=net.bac.sbe.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1169)
-- ~~[KEKS Pay](https://play.google.com/store/apps/details?id=agency.sevenofnine.erstewallet.production)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1175)
 - [Scotiabank CR, Banca Móvil](https://play.google.com/store/apps/details?id=com.mobtion.scotiabank.mobilebanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/678)
 
 ### Croatia
 
 - [Erste mBanking](https://play.google.com/store/apps/details?id=com.infinum.erste) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/817)
 - [George Croatia](https://play.google.com/store/apps/details?id=hr.erstebank.george) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/373)
-- [KEKS Pay](https://play.google.com/store/apps/details?id=agency.sevenofnine.erstewallet.production) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/402)
+- ~~[KEKS Pay](https://play.google.com/store/apps/details?id=agency.sevenofnine.erstewallet.production)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/402)
 - [mHPB](https://play.google.com/store/apps/details?id=co.infinum.hpb) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/816)
 - [mojaRBA BIZ](https://play.google.com/store/apps/details?id=hr.rba.mojarbabiz) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/819)
 - [m-zaba](https://play.google.com/store/apps/details?id=hr.asseco.android.zaba.new) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/461)
@@ -400,7 +399,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [BoursoBank](https://play.google.com/store/apps/details?id=com.boursorama.android.clients) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/147)
 - [Chèque-Vacances](https://play.google.com/store/apps/details?id=fr.ancv.beneficiaire) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/866)
 - [CIC banque: Compte & Assurance](https://play.google.com/store/apps/details?id=com.cic_prod.bad) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/526)
-- [CIC Pay : paiement mobile](https://play.google.com/store/apps/details?id=com.ei.payment.app.cic) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/527)
+- ~~[CIC Pay : paiement mobile](https://play.google.com/store/apps/details?id=com.ei.payment.app.cic)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/527)
 - [Credit Coopératif](https://play.google.com/store/apps/details?id=com.credit_coop.android.mobilebanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/232)
 - [Crédit Mutuel Banque Assurance](https://play.google.com/store/apps/details?id=com.cm_prod.bad) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/613)
 - ~~[Crédit Mutuel Pay](https://play.google.com/store/apps/details?id=com.ei.payment.app.cm)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1187)
@@ -859,7 +858,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 ### Qatar
 
 - [CBQ Mobile](https://play.google.com/store/apps/details?id=com.cbq.CBMobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1071)
-- ~~[Dukhan Mobile](https://play.google.com/store/apps/details?id=com.Barwa)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1088)
+- [Dukhan Mobile](https://play.google.com/store/apps/details?id=com.Barwa) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1088)
 - [QNB Mobile](https://play.google.com/store/apps/details?id=com.vipera.ts.starter.QNB) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1070)
 
 ### Romania
