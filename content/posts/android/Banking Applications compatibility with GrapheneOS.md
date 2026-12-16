@@ -215,6 +215,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [Inter&Co: Conta, Cartão e Pix](https://play.google.com/store/apps/details?id=br.com.intermedium) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/411)
 - [Nomad: Conta em Dólar e Cartão](https://play.google.com/store/apps/details?id=com.nomadfintech.bank.app.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/852)
 - [Novo App CAIXA](https://play.google.com/store/apps/details?id=br.gov.caixa.superapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1189)
+  - This app appears to be very fussy about which other apps are running and may consequently be better suited in a secondary profile.
 - [Nubank: conta, cartão e mais](https://play.google.com/store/apps/details?id=com.nu.production) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/92)
 - [Santander Brasil](https://play.google.com/store/apps/details?id=com.santander.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/151)
 - [Santander Empresas](https://play.google.com/store/apps/details?id=com.santandermovelempresarial.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/153)
@@ -1073,7 +1074,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
   - This app has whitelisted GrapheneOS through the hardware attestation api.
 - [ZKB Access](https://play.google.com/store/apps/details?id=ch.zkb.digipass) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/94)
 - [ZKB Mobile Banking](https://play.google.com/store/apps/details?id=ch.zkb.slv.mobile.client.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/93)
-- [ZKB TWINT](https://play.google.com/store/apps/details?id=ch.zkb.twint) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/824)
+- ~~[ZKB TWINT](https://play.google.com/store/apps/details?id=ch.zkb.twint)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/824)
 
 ### Taiwan
 
@@ -1280,6 +1281,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [Valley Strong Mobile Banking](https://play.google.com/store/apps/details?id=com.ksfcu.ksfcu) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/706)
 - [Venmo](https://play.google.com/store/apps/details?id=com.venmo) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/512)
 - [Verizon Visa Card](https://play.google.com/store/apps/details?id=com.verizon.fintech.isaac) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/872)
+- ~~[Wealthfront: Save and Invest](https://play.google.com/store/apps/details?id=com.wealthfront)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1196)
 - [WECU Mobile](https://play.google.com/store/apps/details?id=com.wecu.mobilebanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/681)
 - [Wells Fargo Mobile](https://play.google.com/store/apps/details?id=com.wf.wellsfargomobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/63)
 - [Westerra Credit Union](https://play.google.com/store/apps/details?id=com.westerra.release.prod.release) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/642)
