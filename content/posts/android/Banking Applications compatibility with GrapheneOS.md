@@ -104,7 +104,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [ANZ Australia](https://play.google.com/store/apps/details?id=com.anz.android.gomoney) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/157)
 - [ANZ Plus](https://play.google.com/store/apps/details?id=com.anz.lotus) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/313)
 - [Bank Australia App](https://play.google.com/store/apps/details?id=com.fusion.banking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/55)
-  - For this app to run you must block it from using the Play Integrity API.
+  - reCAPTCHA as part of the registering process appears to fail for some users.
 - [BankVic Mobile Banking](https://play.google.com/store/apps/details?id=com.bankvic.androidsmartapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/557)
 - [Bankwest](https://play.google.com/store/apps/details?id=au.com.bankwest.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/757)
 - [Bank of Melbourne Banking](https://play.google.com/store/apps/details?id=org.bom.bank) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/800)
@@ -266,6 +266,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [TD Easy Trade](https://play.google.com/store/apps/details?id=com.td.investing.lite) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/680)
 - [Triangle](https://play.google.com/store/apps/details?id=com.canadiantire.triangle) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1145)
 - [Wealthsimple - Grow your money](https://play.google.com/store/apps/details?id=com.wealthsimple.trade) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/117)
+- [Western Union Send Money CA](https://play.google.com/store/apps/details?id=com.westernunion.moneytransferr3app.ca) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1195)
 
 ### Chile
 
@@ -434,7 +435,6 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [1822direkt QRTAN+](https://play.google.com/store/apps/details?id=de.direkt1822.qrtanplus) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/438)
 - [1822TAN+](https://play.google.com/store/apps/details?id=de.direkt1822.tanplus) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/368)
 - [apoTAN](https://play.google.com/store/apps/details?id=com.apobank_apotanplus) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/428)
-  - This app does not currently work on the Pixel 10 series!
 - [BBBank-Banking](https://play.google.com/store/apps/details?id=de.bbbank.banking.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/879)
 - [BBVA Germany | Online banking](https://play.google.com/store/apps/details?id=com.bbva.germany) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1190)
 - [BISON - Buy Bitcoin & Co](https://play.google.com/store/apps/details?id=de.bisonapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/605)
@@ -509,7 +509,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - ~~[BEA Mobile 東亞手機銀行](https://play.google.com/store/apps/details?id=com.mtel.androidbea)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1067)
 - [BOCHK中銀香港](https://play.google.com/store/apps/details?id=com.bochk.app.aos) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/482)
 - ~~[DBS IDEAL Mobile](https://play.google.com/store/apps/details?id=com.dbs.ideal)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/494)
-- ~~[EleBank](https://play.google.com/store/apps/details?id=com.airstarbank.mobilebanking)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/708)
+- [EleBank](https://play.google.com/store/apps/details?id=com.airstarbank.mobilebanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/708)
 - ~~[Hang Seng Personal Banking](https://play.google.com/store/apps/details?id=com.hangseng.rbmobile)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/529)
 - [HSBC HK Mobile Banking](https://play.google.com/store/apps/details?id=hk.com.hsbc.hsbchkmobilebanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/303)
   - This app only runs in the owner profile.
@@ -1158,7 +1158,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - ~~[Lloyds Bank Mobile Banking](https://play.google.com/store/apps/details?id=com.grppl.android.shell.CMBlloydsTSB73)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/53)
 - [Marcus by Goldman Sachs®](https://play.google.com/store/apps/details?id=com.marcus.android) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/212)
 - ~~[MBNA Mobile App](https://play.google.com/store/apps/details?id=uk.co.mbna.cardservices.android)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/537)
-- ~~[Mettle business bank account](https://play.google.com/store/apps/details?id=uk.co.mettle.app)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1026)
+- [Mettle business bank account](https://play.google.com/store/apps/details?id=uk.co.mettle.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1026)
 - [Metro Bank](https://play.google.com/store/apps/details?id=uk.co.metrobankonline.mobile.android.production) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/209)
 - [Moneybox - Save and Invest](https://play.google.com/store/apps/details?id=com.moneyboxapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1027)
 - [Monument Bank](https://play.google.com/store/apps/details?id=co.monument.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/977)
