@@ -500,6 +500,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 ### Greece
 
 - [Eurobank Mobile App](https://play.google.com/store/apps/details?id=com.EurobankEFG) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/302)
+- [Magenta Pay](https://play.google.com/store/apps/details?id=gr.payzy) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1194)
 - [myAlpha Mobile](https://play.google.com/store/apps/details/myAlpha_Mobile?id=com.mobileloft.alpha.droid) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/532)
 - [NBG Mobile Banking](https://play.google.com/store/apps/details?id=mbanking.NBG) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/704)
 - [winbank app)](https://play.google.com/store/apps/details?id=gr.winbank.mobile.redesign) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/301)
@@ -553,7 +554,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [IDFC FIRST Bank: MobileBanking](https://play.google.com/store/apps/details?id=com.idfcfirstbank.optimus) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/339)
 - [iMobile Pay: Banking, UPI](https://play.google.com/store/apps/details?id=com.csam.icici.bank.imobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/296)
 - [IndSMART IndianBank Mobile App](https://play.google.com/store/apps/details?id=com.iexceed.ib.digitalbankingprod) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/293)
-- ~~[Kotak Bank: 811 Mobile App](https://play.google.com/store/apps/details?id=com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/905)
+- [Kotak Bank: 811 Mobile App](https://play.google.com/store/apps/details?id=com.kotak811mobilebankingapp.instantsavingsupiscanandpayrecharge) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/905)
 - [Kotak Mobile Banking App](https://play.google.com/store/apps/details?id=com.msf.kbank.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/137)
 - [Paytm: Secure UPI Payments](https://play.google.com/store/apps/details?id=net.one97.paytm) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/140)
 - [PhonePe UPI, Payment, Recharge](https://play.google.com/store/apps/details?id=com.phonepe.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/134)
@@ -1175,7 +1176,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [Tandem Bank](https://play.google.com/store/apps/details?id=uk.co.tandem.android.app) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/978)
 - [Tesco Bank and Clubcard Pay+](https://play.google.com/store/apps/details?id=com.tescobank.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/129)
 - [The Co-operative Bank](https://play.google.com/store/apps/details?id=com.cooperativebank.bank) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/205)
-- ~~[Tide Business Current Account](https://play.google.com/store/apps/details?id=com.tideplatform.banking)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/206)
+- [Tide Business Current Account](https://play.google.com/store/apps/details?id=com.tideplatform.banking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/206)
 - [Trading 212: Stocks, ETFs, ISA](https://play.google.com/store/apps/details?id=com.avuscapital.trading212) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/703)
 - [Triodos Bank UK](https://play.google.com/store/apps/details?id=com.triodos.bankinguk) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/132)
 - [TSB Business Mobile](https://play.google.com/store/apps/details?id=uk.co.tsb.businessmobilebank) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1101)
@@ -1201,6 +1202,8 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [Axos All-In-One Mobile Banking](https://play.google.com/store/apps/details?id=com.axos.udb) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/430)
   - You can't install this app via Google Play because of Play Integrity. However, you can work around this restriction by using the Aurora Store instead.
 - [Bank of America Mobile Banking](https://play.google.com/store/apps/details?id=com.infonow.bofa) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/242)
+- [Barclays US](https://play.google.com/store/apps/details?id=com.barclaycardus) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1197)
+  - You can't install this app via Google Play because of Play Integrity. However, you can work around this restriction by using the Aurora Store instead.
 - [BECU](https://play.google.com/store/apps/details?id=org.becu.androidapp) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/60)
 - [Beneficial State Bank Mobile](https://play.google.com/store/apps/details?id=com.beneficialstatebank.mobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/574)
 - [Betterment Invest & Save Money](https://play.google.com/store/apps/details?id=com.betterment) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/573)
@@ -1281,7 +1284,7 @@ TEST: Test url again after removing the parameters and verify there is no mistak
 - [Valley Strong Mobile Banking](https://play.google.com/store/apps/details?id=com.ksfcu.ksfcu) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/706)
 - [Venmo](https://play.google.com/store/apps/details?id=com.venmo) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/512)
 - [Verizon Visa Card](https://play.google.com/store/apps/details?id=com.verizon.fintech.isaac) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/872)
-- ~~[Wealthfront: Save and Invest](https://play.google.com/store/apps/details?id=com.wealthfront)~~ - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1196)
+- [Wealthfront: Save and Invest](https://play.google.com/store/apps/details?id=com.wealthfront) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/1196)
 - [WECU Mobile](https://play.google.com/store/apps/details?id=com.wecu.mobilebanking) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/681)
 - [Wells Fargo Mobile](https://play.google.com/store/apps/details?id=com.wf.wellsfargomobile) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/63)
 - [Westerra Credit Union](https://play.google.com/store/apps/details?id=com.westerra.release.prod.release) - [Report](https://github.com/PrivSec-dev/banking-apps-compat-report/issues/642)
